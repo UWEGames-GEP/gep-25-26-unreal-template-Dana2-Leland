@@ -5,6 +5,13 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
+				"C:/Users/d2-leland/Documents/GitHub/gep-25-26-unreal-template-Dana2-Leland/GEP_Template/Content/ThirdPerson/Blueprints/GameStates/BP_PauseState.uasset",
+				"C:/Users/d2-leland/Documents/GitHub/gep-25-26-unreal-template-Dana2-Leland/GEP_Template/Content/ThirdPerson/Blueprints/GameStates/BP_PlayState.uasset",
+				"C:/Users/d2-leland/Documents/GitHub/gep-25-26-unreal-template-Dana2-Leland/GEP_Template/Content/ThirdPerson/Blueprints/GameStates/BP_GameStateManager.uasset",
+				"C:/Users/d2-leland/Documents/GitHub/gep-25-26-unreal-template-Dana2-Leland/GEP_Template/Content/ThirdPerson/Blueprints/GameStates/BP_InventoryState.uasset",
+				"C:/Users/d2-leland/Documents/GitHub/gep-25-26-unreal-template-Dana2-Leland/GEP_Template/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"C:/Users/d2-leland/Documents/GitHub/gep-25-26-unreal-template-Dana2-Leland/GEP_Template/Content/ThirdPerson/Blueprints/GameStates/I_GameStateManager.uasset",
+				"C:/Users/d2-leland/Documents/GitHub/gep-25-26-unreal-template-Dana2-Leland/GEP_Template/Content/ThirdPerson/Blueprints/GameStates/BP_GameStateManager_Child.uasset",
 				"D:/GEP-Unreal-5.4.4-Template/GEP_Template/Content/StarterContent/Architecture/Floor_400x400.uasset"
 			]
 		}
